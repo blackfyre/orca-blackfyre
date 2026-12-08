@@ -16,7 +16,7 @@ Both app themes use `#e2551d` for primary buttons, focus rings, the selection an
 orca plugin install blackfyre/orca-blackfyre
 ```
 
-Then open Settings → Plugins → Blackfyre and choose the themes under "Use for dark:" and "Use for light:", or pick them in Settings → Appearance.
+Then open Settings → Plugins → Blackfyre. Choose Blackfyre Ink under "Use for dark:", Blackfyre Paper under "Use for light:", then the Blackfyre terminal palette. You can also pick them in Settings → Appearance.
 
 ## Licence
 
