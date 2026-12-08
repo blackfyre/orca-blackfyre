@@ -1,0 +1,36 @@
+{
+  "manifestVersion": 2,
+  "id": "blackfyre-theme",
+  "name": "Blackfyre",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "Ink and paper with one signal orange; Tokyo Night for code and the terminal.",
+  "license": "MIT",
+  "repository": "https://github.com/blackfyre/orca-blackfyre",
+  "homepage": "https://blackfyre.ninja/themes/",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "blackfyre-dark",
+        "title": "Blackfyre Ink",
+        "path": "themes/dark.json"
+      },
+      {
+        "id": "blackfyre-light",
+        "title": "Blackfyre Paper",
+        "path": "themes/light.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "blackfyre",
+        "title": "Blackfyre",
+        "path": "terminal/dark.json"
+      }
+    ]
+  },
+  "capabilities": []
+}
